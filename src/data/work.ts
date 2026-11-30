@@ -68,6 +68,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "Rooibos Limited",
+    logo: "rooibos.png",
     category: "Campaign",
     summary:
       "Global content campaign growing market share for South Africa’s iconic tea export.",
@@ -78,6 +79,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "CUDU Active Gear",
+    logo: "cudu.png",
     category: "E-commerce",
     summary:
       "Full e-commerce build plus always-on social for an active-gear brand.",
@@ -88,6 +90,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "Afrivet Rewards",
+    logo: "afrivet-rewards.png",
     category: "Platform",
     summary:
       "A role-based rewards app for a national veterinary distributor, built and rolled out with dedicated training for every user type, from field agents to super admins.",
@@ -98,6 +101,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "Foresight for Development",
+    logo: "foresight-for-development.png",
     category: "Platform",
     summary:
       "A knowledge-sharing platform rebuild with AI-powered search, a members' community hub, a resource library and an automated newsletter digest.",
@@ -108,6 +112,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "YardHub",
+    logo: "yardhub.png",
     category: "Platform",
     summary:
       "A horse-and-yard management web app for South African equestrian yards, built end-to-end — from the product itself to its marketing site and paid-acquisition campaigns.",
@@ -118,6 +123,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "Breco",
+    logo: "breco.png",
     category: "Campaign",
     summary:
       "A braai recipe competition microsite for a seafood brand, built with a multi-step entry flow, admin-vetted approvals and a People's Choice voting section.",
@@ -128,6 +134,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "Fairvest",
+    logo: "fairvest.png",
     category: "Campaign",
     summary:
       "Brand guidelines and retail-portfolio marketing for a JSE-listed property group — a refreshed brand guide, a national retail brochure and a video campaign refined over multiple rounds.",
@@ -138,6 +145,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "Trio Events",
+    logo: "trio-events.png",
     category: "Campaign",
     summary:
       "PR and media-value reporting across a national outdoor and motoring event portfolio, consolidating sponsor, broadcast and social performance into one report each season.",
@@ -148,6 +156,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     client: "W3Node",
+    logo: "w3node.png",
     category: "Campaign",
     summary:
       "Always-on community content and social management for Africa's Web3 developer conference, keeping sponsor and developer channels active between editions.",
