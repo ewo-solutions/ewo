@@ -40,4 +40,8 @@ export const services = [
     name: "AfriNUUS Features",
     desc: "Get featured on AfriNUUS — sponsored content that puts your brand in front of an engaged audience.",
   },
+  {
+    name: "App Development",
+    desc: "Native and cross-platform apps for iOS, Android and the web — built to launch fast and scale with your business.",
+  },
 ] as const;

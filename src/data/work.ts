@@ -86,4 +86,24 @@ export const caseStudies: CaseStudy[] = [
     stat2: "40+",
     stat2label: "Campaigns",
   },
+  {
+    client: "Afrivet Rewards",
+    category: "Platform",
+    summary:
+      "A role-based rewards app for a national veterinary distributor, built and rolled out with dedicated training for every user type, from field agents to super admins.",
+    stat1: "6",
+    stat1label: "User roles trained",
+    stat2: "5",
+    stat2label: "Training videos produced",
+  },
+  {
+    client: "Foresight for Development",
+    category: "Platform",
+    summary:
+      "A knowledge-sharing platform rebuild with AI-powered search, a members' community hub, a resource library and an automated newsletter digest.",
+    stat1: "18",
+    stat1label: "Library categories indexed",
+    stat2: "2",
+    stat2label: "Delivery phases shipped",
+  },
 ];

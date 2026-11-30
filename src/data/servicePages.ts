@@ -279,6 +279,38 @@ export const servicePages: ServicePage[] = [
       { value: "1st", label: "Afrikaans digital audience." },
     ],
   },
+  {
+    slug: "app-development",
+    num: "09",
+    eyebrow: "App Development",
+    titleLight: "Apps built to",
+    titleBold: "launch",
+    tagline: "Native and cross-platform apps engineered for real-world rollout",
+    introHeading: "Your idea, in your users' pockets — built right the first time.",
+    introP1:
+      "From loyalty and rewards apps to full custom platforms — our developers design, build and ship mobile and web apps that real teams rely on every day. Every build starts with how your users actually work, not just how the screens look.",
+    introP2:
+      "We work across iOS, Android and the web, with role-based access, admin dashboards and the integrations your business already runs on.",
+    deliverablesHeading: "Everything a serious app project needs.",
+    deliverables: [
+      { name: "Discovery & UX", desc: "User flows and role mapping sorted before a line of code." },
+      { name: "Native & cross-platform build", desc: "iOS, Android and web apps built to one shared standard." },
+      { name: "Role-based access", desc: "Admin, staff and customer views, each built for how they work." },
+      { name: "Integrations", desc: "CRM, payments, push notifications and your existing systems, wired in properly." },
+      { name: "Training & rollout", desc: "Guides and walkthroughs so every user type is confident from day one." },
+      { name: "Care & support", desc: "Maintenance, updates and support long after launch." },
+    ],
+    stripEyebrow: "Our stack",
+    stripHeading: "Built to launch fast, built to scale further.",
+    stripBody:
+      "We choose the stack to fit the project — cross-platform where it gets you to market faster, native where performance demands it. Either way, it's fast, secure and yours.",
+    chips: ["iOS", "Android", "Cross-platform", "React Native", "APIs & integrations", "Role-based access"],
+    stats: [
+      { value: "8wk", label: "Typical time to launch." },
+      { value: "99.9%", label: "Uptime across client apps." },
+      { value: "6", label: "User roles per rollout, typical." },
+    ],
+  },
 ];
 
 /** Deliverables panel is lilac by default; dark for these two services

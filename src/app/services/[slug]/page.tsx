@@ -64,7 +64,7 @@ export default async function ServiceDetailPage({
             </p>
             <p className="mt-4 text-sm font-semibold text-lilac">
               <span className="mr-3 inline-block h-px w-[120px] bg-lilac align-middle" />
-              {service.num} / 08
+              {service.num} / {String(servicePages.length).padStart(2, "0")}
             </p>
           </div>
         </div>
