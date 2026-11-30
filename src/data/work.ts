@@ -106,4 +106,54 @@ export const caseStudies: CaseStudy[] = [
     stat2: "2",
     stat2label: "Delivery phases shipped",
   },
+  {
+    client: "YardHub",
+    category: "Platform",
+    summary:
+      "A horse-and-yard management web app for South African equestrian yards, built end-to-end — from the product itself to its marketing site and paid-acquisition campaigns.",
+    stat1: "5",
+    stat1label: "Subscription plans live",
+    stat2: "3",
+    stat2label: "Published client testimonials",
+  },
+  {
+    client: "Breco",
+    category: "Campaign",
+    summary:
+      "A braai recipe competition microsite for a seafood brand, built with a multi-step entry flow, admin-vetted approvals and a People's Choice voting section.",
+    stat1: "4",
+    stat1label: "Entry-form steps built",
+    stat2: "2",
+    stat2label: "Site builds delivered",
+  },
+  {
+    client: "Fairvest",
+    category: "Campaign",
+    summary:
+      "Brand guidelines and retail-portfolio marketing for a JSE-listed property group — a refreshed brand guide, a national retail brochure and a video campaign refined over multiple rounds.",
+    stat1: "10",
+    stat1label: "Video cuts delivered",
+    stat2: "6",
+    stat2label: "Brand guide revision reached",
+  },
+  {
+    client: "Trio Events",
+    category: "Campaign",
+    summary:
+      "PR and media-value reporting across a national outdoor and motoring event portfolio, consolidating sponsor, broadcast and social performance into one report each season.",
+    stat1: "7",
+    stat1label: "Events measured",
+    stat2: "R6.6M",
+    stat2label: "Reported media exposure",
+  },
+  {
+    client: "W3Node",
+    category: "Campaign",
+    summary:
+      "Always-on community content and social management for Africa's Web3 developer conference, keeping sponsor and developer channels active between editions.",
+    stat1: "3",
+    stat1label: "Social posts per week, minimum",
+    stat2: "3rd",
+    stat2label: "Conference edition reached",
+  },
 ];
