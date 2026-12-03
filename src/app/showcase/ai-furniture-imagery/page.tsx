@@ -52,22 +52,22 @@ const studies: Study[] = [
     scenes: [
       {
         src: img("sofa-coastal"),
-        alt: "The same sofa in a coastal apartment at golden hour, on a jute rug beside a travertine coffee table.",
+        alt: "The same sofa in a coastal home at golden hour, on a jute rug beside a travertine coffee table with an open book.",
         label: "Output: scene A",
-        title: "Coastal apartment, golden hour",
+        title: "Coastal home, golden hour",
         spec: [
-          { term: "Setting", detail: "Open-plan living room, full-height glazing over the sea" },
+          { term: "Setting", detail: "Living room with tall windows looking onto the sea" },
           { term: "Light", detail: "Low, warm evening sun" },
-          { term: "Styling", detail: "Travertine table, jute rug, olive branches" },
+          { term: "Styling", detail: "Travertine table, jute rug, branches in a ceramic vase" },
         ],
       },
       {
         src: img("sofa-townhouse"),
-        alt: "The same sofa in a panelled townhouse sitting room with sash windows, herringbone floor and a marble fireplace, in soft daylight.",
+        alt: "The same sofa in a panelled townhouse sitting room with a sash window, herringbone floor and a pale stone fireplace, in soft daylight.",
         label: "Output: scene B",
         title: "Heritage townhouse, overcast morning",
         spec: [
-          { term: "Setting", detail: "Panelled sitting room, sash windows, marble fireplace" },
+          { term: "Setting", detail: "Panelled sitting room, sash window, stone fireplace" },
           { term: "Light", detail: "Soft, cool daylight" },
           { term: "Styling", detail: "Abstract canvas, brass floor lamp, wool rug" },
         ],
@@ -86,7 +86,7 @@ const studies: Study[] = [
     scenes: [
       {
         src: img("table-farmhouse"),
-        alt: "The same walnut table set for dinner in a plastered farmhouse dining room, with linen chairs and steel-framed doors opening onto vineyards.",
+        alt: "The same walnut table, simply laid, in a plastered farmhouse dining room with linen chairs and steel-framed doors opening onto vineyards and mountains.",
         label: "Output: scene",
         title: "Winelands farmhouse, late afternoon",
         spec: [
@@ -109,11 +109,11 @@ const studies: Study[] = [
     scenes: [
       {
         src: img("chair-study"),
-        alt: "The same leather armchair in a dark-panelled study at dusk, beside a brass reading lamp and a small side table, on a patterned rug.",
+        alt: "The same leather armchair in a home library at dusk, beside a brass reading lamp and a small side table with an open book and a cup, on a patterned rug.",
         label: "Output: scene",
-        title: "Study, evening",
+        title: "Home library, evening",
         spec: [
-          { term: "Setting", detail: "Dark-panelled library corner at dusk" },
+          { term: "Setting", detail: "Library corner with dark shelving, at dusk" },
           { term: "Light", detail: "A single brass reading lamp" },
           { term: "Styling", detail: "Patterned rug, side table, open book" },
         ],
@@ -217,16 +217,16 @@ export default function AiFurnitureImageryPage() {
           <div className="relative aspect-[3/2] overflow-hidden rounded-panel lg:aspect-[2/1]">
             <Image
               src={img("sofa-coastal")}
-              alt="A curved ivory bouclé sofa on an oak plinth in an open-plan living room with floor-to-ceiling windows over the sea, lit by low evening sun."
+              alt="A curved ivory bouclé sofa on an oak plinth in a living room with tall windows looking onto the sea, lit by low evening sun."
               fill
               priority
               quality={90}
               sizes="(max-width: 1848px) 100vw, 1776px"
-              className="object-cover object-[50%_62%]"
+              className="object-cover object-[50%_58%]"
             />
           </div>
           <figcaption className="mx-auto mt-4 max-w-[1354px] text-[14.5px] text-ink/60">
-            Study 01. A curved bouclé sofa placed in a coastal apartment at golden hour,
+            Study 01. A curved bouclé sofa placed in a coastal home at golden hour,
             generated from the studio shot shown below.
           </figcaption>
         </figure>
@@ -334,8 +334,8 @@ export default function AiFurnitureImageryPage() {
                     <Image
                       src={scene.src}
                       alt={scene.alt}
-                      width={2000}
-                      height={1333}
+                      width={1600}
+                      height={1066}
                       quality={90}
                       sizes="(max-width: 1024px) 100vw, 880px"
                       className="w-full"
@@ -423,10 +423,11 @@ export default function AiFurnitureImageryPage() {
           ))}
         </div>
         <p className="mt-12 max-w-[760px] text-[16.5px] leading-[1.75] text-ink/80">
-          The images above were made in a single pass with no retouching. Compare each
-          studio shot with its scene and you will find small differences in detail. On
-          client work, step three exists to catch exactly that before anything reaches
-          you.
+          The scenes above come straight from the generator, with only overall
+          sharpening and grain applied and no retouching of the furniture itself.
+          Compare each studio shot with its scene and you will find small differences
+          in detail. On client work, step three exists to catch exactly that before
+          anything reaches you.
         </p>
       </section>
 
