@@ -14,7 +14,7 @@ import { tagline } from "@/data/site";
 export const metadata: Metadata = pageMetadata({
   title: "Services",
   description:
-    "Full-scale digital marketing services from EWO Solutions: website development, pay-per-click advertising, social media, content creation, graphic design, email marketing and more.",
+    "Full-scale digital marketing services from EWO Solutions: AI solutions, app development, website development, pay-per-click advertising, social media, content creation, graphic design, email marketing and more.",
   path: "/services",
 });
 

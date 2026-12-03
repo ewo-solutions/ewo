@@ -25,7 +25,7 @@ import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "EWO Solutions — Digital Marketing Agency in Cape Town",
   description:
-    "EWO Solutions turns vision into reality — a digital marketing agency in Somerset West, Cape Town delivering web development, PPC, social media, content and design that grow your brand online.",
+    "EWO Solutions turns vision into reality — a digital marketing agency in Somerset West, Cape Town delivering AI solutions, app development, web development, PPC, social media, content and design that grow your brand online.",
   path: "/",
   absoluteTitle: true,
 });
@@ -35,11 +35,20 @@ export default function HomePage() {
     <main>
       {/* HERO */}
       <header className="mx-auto flex max-w-[1426px] flex-wrap items-start justify-between gap-10 px-9 pt-[100px] pb-[90px]">
-        <h1 className="text-[clamp(80px,11vw,190px)] font-light leading-[1.02] tracking-[-2px]">
-          We are
-          <br />
-          <HeroWord />
-        </h1>
+        <div>
+          <Link
+            href="/services/ai-solutions"
+            className="mb-7 inline-flex items-center gap-2.5 rounded-full bg-lime px-5 py-2.5 text-sm font-semibold text-ink transition-transform duration-250 hover:-translate-y-[2px]"
+          >
+            <span aria-hidden>✦</span>
+            AI solutions, chatbots &amp; AI-ready marketing — now live
+          </Link>
+          <h1 className="text-[clamp(80px,11vw,190px)] font-light leading-[1.02] tracking-[-2px]">
+            We are
+            <br />
+            <HeroWord />
+          </h1>
+        </div>
         <div className="max-w-[400px] pt-6 text-right">
           <p className="text-[clamp(20px,1.8vw,28px)] leading-[1.25] tracking-[.05em]">
             <strong className="text-lilac">{tagline.strong}</strong>
@@ -58,6 +67,8 @@ export default function HomePage() {
           "strategy",
           "design",
           "development",
+          "AI",
+          "apps",
           "content",
           "advertising",
           "social media",

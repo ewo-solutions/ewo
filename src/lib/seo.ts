@@ -18,7 +18,7 @@ export const siteConfig = {
   name: "EWO Solutions",
   legalName: "EWO Solutions (PTY) Ltd",
   shortDescription:
-    "Digital marketing agency in Somerset West, Cape Town — websites, PPC, social media, content and design that grow your brand online.",
+    "Digital marketing agency in Somerset West, Cape Town — AI solutions, apps, websites, PPC, social media, content and design that grow your brand online.",
   locality: "Somerset West",
   region: "Western Cape",
   country: "ZA",

@@ -1,5 +1,6 @@
 export const heroWords = [
   "creative",
+  "AI-driven",
   "strategic",
   "digital",
   "artisans",
@@ -18,7 +19,7 @@ export const philosophy = {
 export const whatWeDo = {
   eyebrow: "What we do",
   heading: "We provide full-scale digital marketing solutions to our clients",
-  body: "EWO Solutions delivers complete digital marketing — from strategy to execution — including social media, content, web development, PPC, and more. Phased, one-off services are also available.",
+  body: "EWO Solutions delivers complete digital marketing — from strategy to execution — including AI solutions, app development, web development, social media, content, PPC, and more. Phased, one-off services are also available.",
 };
 
 export const stats = [

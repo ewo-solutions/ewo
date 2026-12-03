@@ -9,8 +9,16 @@ export const servicesIntro = {
 
 export const services = [
   {
+    name: "AI Solutions",
+    desc: "Custom AI models, chatbots and automation — plus AI marketing and AI-indexing so your brand gets found by AI search too.",
+  },
+  {
     name: "Website Development",
     desc: "From standard corporate websites to involved custom platforms — our developers create it all, engineered to convert and built to scale.",
+  },
+  {
+    name: "App Development",
+    desc: "Native and cross-platform apps for iOS, Android and the web — built to launch fast and scale with your business.",
   },
   {
     name: "Content Creation",
@@ -39,9 +47,5 @@ export const services = [
   {
     name: "AfriNUUS Features",
     desc: "Get featured on AfriNUUS — sponsored content that puts your brand in front of an engaged audience.",
-  },
-  {
-    name: "App Development",
-    desc: "Native and cross-platform apps for iOS, Android and the web — built to launch fast and scale with your business.",
   },
 ] as const;

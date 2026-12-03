@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 
 const serviceLabels = [
+  "AI Solutions",
   "Website",
   "App Development",
   "Content",
